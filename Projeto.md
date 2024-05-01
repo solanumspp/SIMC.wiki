@@ -1,12 +1,14 @@
-# 1. Descrição do Projeto:
+# Sensor Inteligente de Monóxido de Carbono (SIMC)
+
+## 1. Descrição do Projeto:
 
 O projeto Sensor Inteligente de Monóxido de Carbono (SIMC) visa desenvolver e implementar uma solução inovadora e sustentável para a detecção precoce de incêndios florestais. O SIMC utiliza sensores de baixo custo e alta precisão para detectar monóxido de carbono no ar, um indicador precoce de incêndios.
 
-# 2. Objetivos:
+## 2. Objetivos:
 
 Objetivo Geral: Desenvolver e implementar o SIMC para auxiliar na detecção precoce de incêndios florestais, protegendo a biodiversidade, os recursos hídricos e os serviços ecossistêmicos.
 
-## Objetivos Específicos:
+### Objetivos Específicos:
 
 Desenvolver um protótipo funcional do SIMC utilizando materiais reciclados, principalmente garrafas PET.
 
@@ -58,7 +60,7 @@ Captação de recursos para a produção e instalação de SIMCs em diversas ár
 
 Treinamento de profissionais para operação e monitoramento do SIMC em larga escala.
 
-### 5. Cronograma:
+## 5. Cronograma:
 
 O projeto será desenvolvido em um cronograma de 12 meses, dividido em etapas:
 
