@@ -81,10 +81,8 @@ Gestão de projetos
 
 O orçamento total do projeto é estimado em R$ xxxxxxxxx, detalhado da seguinte forma:
 
-Desenvolvimento de protótipos: R$ xxxxxxxxx
-Implementação em área piloto: R$ xxxxxxxxx
-Desenvolvimento da plataforma online: R$ xxxxxxxxx
-Implementação em larga escala: R$ xxxxxxxxx
+Desenvolvimento de protótipo e implementação em uma área piloto (Unidade de Conservação Roosevelt): R$ 1.075,94
+Implementação em larga escala (um protótipo para cada uma das 2446 unidades de conservação): R$ 2.631.749,24
 
 ## 8. Impacto Esperado:
 
