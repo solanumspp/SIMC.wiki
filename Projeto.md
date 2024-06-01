@@ -79,7 +79,7 @@ Gestão de projetos
 
 ## 7. Orçamento:
 
-O orçamento total do projeto é estimado em R$ xxxxxxxxx, detalhado da seguinte forma:
+O orçamento total do projeto é estimado em R$ 2.631.749,24, detalhado da seguinte forma:
 
 Desenvolvimento de protótipo e implementação em uma área piloto (Unidade de Conservação Roosevelt): R$ 1.075,94
 Implementação em larga escala (um protótipo para cada uma das 2446 unidades de conservação): R$ 2.631.749,24
