@@ -1,15 +1,16 @@
 ## Objetivo:
 
-Este guia irá te auxiliar a entender o funcionamento do código e conexões para o desenvolver o sensor de monóxido de carbono que notifica o risco de incêndio via SMS.
+Este guia irá te auxiliar a entender o funcionamento do código e conexões para o desenvolver o Sensor Inteligente de Monóxido de Carbono e Assinatura Térmica, que notifica o risco de incêndio via Telegram.
 
-## Materiais necessários:
+## Materiais necessários para este protótipo inicial:
 
-1. Módulo ESP32
-1. Sensor de monóxido de carbono (MQ-9 ou similar)
-1. Módulo GSM/GPRS (SIM800L ou similar)
-1. Cabo USB
-1. Computador com Arduino IDE instalado
-1. Cartão SIM com plano de dados ativo
+- Computador com Arduino IDE instalado
+- Módulo ESP32
+- Cabo USB
+- Sensor Keyes KY-026 para detecção de radiação infravermelha
+- Display LCD 16x2 tipo LCD1602
+- Módulo IIC LCM1602 para displays LCD 16x2
+- Protoboard 2420 pontos
 
 ## Etapas:
 
